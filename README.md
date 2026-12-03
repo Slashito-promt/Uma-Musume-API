@@ -111,6 +111,8 @@ data/
 
 ## Build y entrega pública
 
+**Repositorio público de entrega:** <https://github.com/Slashito-promt/Uma-Musume-API>
+
 El repositorio debe publicarse en GitHub como **público** y la URL debe registrarse en la planilla de entrega. Después de la fecha límite no se deben hacer commits a `main/master`, según la rúbrica.
 El workflow [`quality.yml`](.github/workflows/quality.yml) automatiza typecheck, verificación de datos, build y smoke al conectar el repositorio.
 
